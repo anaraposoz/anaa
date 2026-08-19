@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Servo Motores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Controle de Servos - Arduino</h1>
+
+        <button id="btnConnect" class="btn-connect">Conectar ao Arduino</button>
+
+        <!-- Controle Servo 1 -->
+        <div class="control-card">
+            <div class="header-card">
+                <h3>Servo Motor 1</h3>
+                <div id="led1" class="led-indicator" title="Status LED 1"></div>
+            </div>
+            <input type="range" id="slider1" min="0" max="180" value="0" disabled>
+            <p>Ângulo: <span id="angle1" class="angle-display">0</span>°</p>
+        </div>
+
+        <!-- Controle Servo 2 -->
+        <div class="control-card">
+            <div class="header-card">
+                <h3>Servo Motor 2</h3>
+                <div id="led2" class="led-indicator" title="Status LED 2"></div>
+            </div>
+            <input type="range" id="slider2" min="0" max="180" value="0" disabled>
+            <p>Ângulo: <span id="angle2" class="angle-display">0</span>°</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
